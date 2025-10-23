@@ -12,7 +12,7 @@ numpy==1.26.2
 
 # AI Detection
 transformers==4.35.2
-torch==2.1.1
+torch==2.2.0
 
 # Text Analytics
 textstat==0.7.3
