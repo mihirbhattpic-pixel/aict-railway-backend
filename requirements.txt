@@ -1,0 +1,18 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+gunicorn==21.2.0
+
+# Text Extraction
+PyMuPDF==1.23.8
+python-docx==1.1.0
+
+# NLP & Analysis
+scikit-learn==1.3.2
+numpy==1.26.2
+
+# AI Detection
+transformers==4.35.2
+torch==2.1.1
+
+# Text Analytics
+textstat==0.7.3
